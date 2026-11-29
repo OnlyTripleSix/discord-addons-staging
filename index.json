@@ -1,0 +1,37 @@
+{
+  "format": 1,
+  "name": "Purge Tools recovery beta",
+  "description": "Isolated mobile recovery test build",
+  "plugins": {
+    "dev.itstriplesix.purge-tools": {
+      "name": "Purge Tools",
+      "description": "Purge messages and reactions with account-specific filters, pacing, checkpoints, reports, and persistent scan recovery and opt-in confirmed-job recovery.",
+      "author": "ItsTripleSix",
+      "icon": "TrashIcon",
+      "channels": {
+        "latest": "0.1.2-beta.1"
+      },
+      "versions": {
+        "0.1.2-beta.1": {
+          "url": "https://raw.githubusercontent.com/OnlyTripleSix/discord-addons-staging/test/valenced-purge-recovery/dev.itstriplesix.purge-tools@0.1.2-beta.1.zip",
+          "sha256": "bc9f61d65e14f663a20fcbcde2157cff5cba6ef60c5d82f1ce5dc5abc779e648",
+          "size": 175039,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            },
+            "valenced.settings": {
+              "version": "*"
+            },
+            "valenced.settings.plugins": {
+              "version": "*"
+            }
+          }
+        }
+      }
+    }
+  }
+}

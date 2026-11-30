@@ -9,13 +9,13 @@
       "author": "ItsTripleSix",
       "icon": "TrashIcon",
       "channels": {
-        "latest": "0.1.4"
+        "latest": "0.1.5"
       },
       "versions": {
-        "0.1.4": {
-          "url": "https://raw.githubusercontent.com/OnlyTripleSix/discord-addons-staging/test/valenced-purge-recovery/dev.itstriplesix.purge-tools@0.1.4.zip",
-          "sha256": "4fc58fba0da6b6b3064003675853f25db7063e0eba4f3a6b74424262f48b620b",
-          "size": 183021,
+        "0.1.5": {
+          "url": "https://raw.githubusercontent.com/OnlyTripleSix/discord-addons-staging/test/valenced-purge-recovery/dev.itstriplesix.purge-tools@0.1.5.zip",
+          "sha256": "402cdec76583b388937f7c64a6e902f2d5fe193f98f65fe8d815adc0f20a4dca",
+          "size": 185255,
           "dependencies": {
             "valenced.api": {
               "version": ">=1 <2"
